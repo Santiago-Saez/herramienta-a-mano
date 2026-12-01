@@ -1,0 +1,2 @@
+{"ts": "2026-12-01T19:24:36", "tipo": "inicio", "tarea": "tu tarea", "modelo": "gpt-4o-mini"}
+{"ts": "2026-12-01T19:24:37", "tipo": "error", "detalle": "ERROR de modelo/red: HTTP Error 401: Unauthorized", "codigo_http": 401}
